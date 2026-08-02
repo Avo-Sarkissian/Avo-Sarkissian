@@ -11,12 +11,13 @@ I build AI systems end to end and ship them fast, mostly around financial market
 **AI for markets and decisions**
 
 - **AlphaSwarm:** a multi-agent financial simulation that runs 100 AI personas through a three-round consensus cascade, entirely on local hardware. Feed it a market rumor and watch quants, whales, and policy wonks analyze it, react to each other, and converge. Python, React/TypeScript, FastAPI, Neo4j, Ollama. [Code](https://github.com/Avo-Sarkissian/AlphaSwarm)
-- **Quant 2020:** an end-to-end AI equity research and paper-trading system. AI analysts produce source-grounded research, a configurable screener and portfolio engine turn it into decisions, and a human-in-the-loop console approves, rejects, or adjusts each one. Python, React. Private.
+- **Quant 2020:** an end-to-end AI equity research and paper-trading system. AI analysts produce regime-aware research grounded in cited sources, a configurable screener and portfolio engine turn it into decisions, and a human-in-the-loop console approves, rejects, or adjusts each one. Python, React. Private.
 - **PokerAssistant:** a real-time probability engine that evaluates over two million Monte Carlo scenarios per second on the GPU to price decisions under uncertainty, using the same tools (Monte Carlo, confidence intervals) that sit behind portfolio risk and options pricing. Swift, Metal. [Code](https://github.com/Avo-Sarkissian/PokerAssistant)
 
 **Applied AI and perception**
 
-- **AI Frontier:** a live dashboard comparing more than 255 large language models on cost, speed, and intelligence, refreshed hourly. The Python charting code runs in the browser through Pyodide, so there is no server. [Live](https://avo-sarkissian.github.io/AI-Frontier-Database/) · [Code](https://github.com/Avo-Sarkissian/AI-Frontier-Database)
+- **AI Frontier:** a live dashboard mapping the AI model landscape, comparing 300+ models on cost, speed, and intelligence across text, image, video, and embeddings, refreshed hourly. The Python charting code runs in the browser through Pyodide, so there is no server. [Live](https://avo-sarkissian.github.io/AI-Frontier-Database/) · [Code](https://github.com/Avo-Sarkissian/AI-Frontier-Database)
+- **Arctic Edge:** ski carving telemetry from a phone in your pocket, no extra hardware. It reads a 100 Hz motion stream, works out on its own which segments are runs and which are chairlift rides, gives live feedback on the way down, and scores each run afterward. Built to say "not measured" instead of guessing a number. Swift 6, SwiftUI, SwiftData, CoreMotion. [Code](https://github.com/Avo-Sarkissian/Arctic-Edge)
 - **Pickle Vision:** turns a single mounted iPhone into an automated referee for a pickleball court, calling balls in or out from on-device computer vision. Swift, Vision, Core ML. [Code](https://github.com/Avo-Sarkissian/Pickle-Vision)
 - **HFO Analyzer:** a research tool from my work at Yale that uses signal processing and machine learning to detect high-frequency oscillations in brain-imaging data, in support of epilepsy diagnostics. Python, MATLAB. Private.
 
@@ -26,7 +27,7 @@ I build AI systems end to end and ship them fast, mostly around financial market
 
 ## Stack
 
-AI and ML: multi-agent orchestration, local LLM inference (Ollama), Core ML and Vision, Pyodide
+AI and ML: multi-agent orchestration, local LLM inference (Ollama), Core ML and Vision, on-device sensor fusion, Pyodide
 Languages: Python, Swift, TypeScript
 Web and services: React, FastAPI, Next.js, Plotly Dash
 Data: Neo4j, Supabase
